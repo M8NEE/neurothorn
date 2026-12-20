@@ -2,7 +2,7 @@
 
 **See everything you know.** Neurothorn is an app for Mac and Windows that turns your notes and AI chats into a living galaxy or a glowing 3D brain.
 
-**[Website](https://m8nee.github.io/neurothorn/)**
+**[Website](https://m8nee.github.io/neurothorn/)** · [![GitHub stars](https://img.shields.io/github/stars/M8NEE/neurothorn?style=social)](https://github.com/M8NEE/neurothorn/stargazers)
 
 ![Your notes as a brain](docs/media/brain.gif)
 
@@ -84,6 +84,8 @@ To keep a folder out of the app, put an empty file called `.nosky` in it.
 **What can it read?** Only the folders you choose, plus your Claude Code chats if you say yes during setup. On a Mac, macOS asks before it can use Calendar or Mail. On Windows, it reads only the calendars you connect.
 
 **Does anything get uploaded?** Not your notes. They're read on your computer. If you connect a calendar, events you add go to that calendar. On Windows, your sign-in details are encrypted and sent only to the calendar service you connect. The music players are the normal YouTube Music and Spotify websites, so their own privacy rules apply. See the full [privacy policy](https://m8nee.github.io/neurothorn/privacy.html).
+
+**Like it?** ⭐ Press **Star** at the top of this page. It's free and helps more people find Neurothorn.
 
 **Found a problem?** Open an issue on this page. Please don't include private notes in screenshots.
 
