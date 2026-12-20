@@ -6,12 +6,12 @@
 
 ![Your notes as a brain](docs/media/brain.gif)
 
-**Free for 7 days, then £8.99 once.** No card, no account and no subscription.
+**Free.** No trial, no account, no subscription and no ads. If you like it, you can [leave a tip](https://m8nee.github.io/neurothorn/#support).
 
 | | Download | Needs |
 |---|---|---|
-| **Mac** | **[Neurothorn-1.2.dmg](../../releases/latest/download/Neurothorn-1.2.dmg)** | macOS 14 or later, Apple silicon or Intel |
-| **Windows** | **[Neurothorn-Setup-1.2.0.exe](../../releases/latest/download/Neurothorn-Setup-1.2.0.exe)** | 64-bit Windows 10 or 11 |
+| **Mac** | **[Neurothorn-1.3.dmg](../../releases/latest/download/Neurothorn-1.3.dmg)** | macOS 14 or later, Apple silicon or Intel |
+| **Windows** | **[Neurothorn-Setup-1.3.0.exe](../../releases/latest/download/Neurothorn-Setup-1.3.0.exe)** | 64-bit Windows 10 or 11 |
 
 ## Why Neurothorn?
 Most note apps are good at storing things. After a while your best ideas are buried in folders you never open. Neurothorn makes you want to look at them again.
@@ -20,7 +20,7 @@ Most note apps are good at storing things. After a while your best ideas are bur
 - **It works with the notes you already have.** Point it at any folder, including an Obsidian vault. There's nothing to move or convert, and you can keep using your other apps.
 - **It finds what you forgot.** Discover shows notes on the same subject that aren't linked, notes you haven't opened for a while, and to-dos you never finished.
 - **It stays on your computer.** There's no Neurothorn account, no tracking and no server. Discover works offline and uses no AI service.
-- **You pay once.** £8.99, with no monthly bill.
+- **It's free.** Every feature, with no trial and no ads.
 
 ![Notes as constellations, chats in orbit](docs/media/home.jpg)
 
@@ -56,14 +56,14 @@ Also inside, under **More**: Google and Apple calendars, a training log, Apple H
 ![Discover](docs/media/discover.jpg)
 
 ## Install on a Mac
-1. [Download the `.dmg`](../../releases/latest/download/Neurothorn-1.2.dmg), open it and drag Neurothorn to Applications.
+1. [Download the `.dmg`](../../releases/latest/download/Neurothorn-1.3.dmg), open it and drag Neurothorn to Applications.
 2. Open the app. macOS will say it can't check it, because the app isn't registered with Apple yet. Choose **Done**.
 3. Open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. Enter your Mac password, then choose **Open**.
 
 You only do this once for each version. After an update, macOS may ask again for access to your calendar, mail or folders.
 
 ## Install on Windows
-1. [Download the installer](../../releases/latest/download/Neurothorn-Setup-1.2.0.exe) and open it.
+1. [Download the installer](../../releases/latest/download/Neurothorn-Setup-1.3.0.exe) and open it.
 2. Windows may say it protected your PC, because the app isn't signed by a registered publisher yet. Choose **More info**, then **Run anyway**.
 3. Neurothorn installs and adds a shortcut to your desktop. It doesn't need an administrator password.
 
@@ -77,17 +77,15 @@ You only do this once for each version. After an update, macOS may ask again for
 To keep a folder out of the app, put an empty file called `.nosky` in it.
 
 ## Questions
-**What happens after 7 days?** The app asks for a licence key. Paste the key from your email to unlock it for good.
+**Is it really free?** Yes, every feature, for as long as you like. Tips are welcome but never required.
 
-**Where do I buy a key?** On the [website](https://m8nee.github.io/neurothorn/). Refunds are given within 14 days for any reason.
-
-**Will I lose my notes if I don't buy it?** No. They're ordinary files in your own folder, and they stay there.
+**I have version 1.2 and the trial ended.** Download 1.3 above. It opens without a licence, and your notes and settings stay as they were.
 
 **What can it read?** Only the folders you choose, plus your Claude Code chats if you say yes during setup. On a Mac, macOS asks before it can use Calendar or Mail. On Windows, it reads only the calendars you connect.
 
-**Does anything get uploaded?** Not your notes. They're read on your computer, and licence keys are checked there too. If you connect a calendar, events you add go to that calendar. On Windows, your sign-in details are encrypted and sent only to the calendar service you connect. The music players are the normal YouTube Music and Spotify websites, so their own privacy rules apply. See the full [privacy policy](https://m8nee.github.io/neurothorn/privacy.html).
+**Does anything get uploaded?** Not your notes. They're read on your computer. If you connect a calendar, events you add go to that calendar. On Windows, your sign-in details are encrypted and sent only to the calendar service you connect. The music players are the normal YouTube Music and Spotify websites, so their own privacy rules apply. See the full [privacy policy](https://m8nee.github.io/neurothorn/privacy.html).
 
 **Found a problem?** Open an issue on this page. Please don't include private notes in screenshots.
 
 ---
-© 2026 Neurothorn. All rights reserved. You may use the app, but you may not sell it, share licence keys or pass on changed copies. Neurothorn is not affiliated with Anthropic, OpenAI, Obsidian, Apple, Google, Microsoft or Spotify.
+© 2026 Neurothorn. All rights reserved. You may use the app for free, but you may not sell it or pass on changed copies. Neurothorn is not affiliated with Anthropic, OpenAI, Obsidian, Apple, Google, Microsoft or Spotify.
