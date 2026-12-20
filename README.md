@@ -10,8 +10,8 @@
 
 | | Download | Needs |
 |---|---|---|
-| **Mac** | **[Neurothorn-1.3.dmg](../../releases/latest/download/Neurothorn-1.3.dmg)** | macOS 14 or later, Apple silicon or Intel |
-| **Windows** | **[Neurothorn-Setup-1.3.0.exe](../../releases/latest/download/Neurothorn-Setup-1.3.0.exe)** | 64-bit Windows 10 or 11 |
+| **Mac** | **[Neurothorn-1.4.dmg](../../releases/latest/download/Neurothorn-1.4.dmg)** | macOS 14 or later, Apple silicon or Intel |
+| **Windows** | **[Neurothorn-Setup-1.4.0.exe](../../releases/latest/download/Neurothorn-Setup-1.4.0.exe)** | 64-bit Windows 10 or 11 |
 
 ## Why Neurothorn?
 Most note apps are good at storing things. After a while your best ideas are buried in folders you never open. Neurothorn makes you want to look at them again.
@@ -56,14 +56,14 @@ Also inside, under **More**: Google and Apple calendars, a training log, Apple H
 ![Discover](docs/media/discover.jpg)
 
 ## Install on a Mac
-1. [Download the `.dmg`](../../releases/latest/download/Neurothorn-1.3.dmg), open it and drag Neurothorn to Applications.
+1. [Download the `.dmg`](../../releases/latest/download/Neurothorn-1.4.dmg), open it and drag Neurothorn to Applications.
 2. Open the app. macOS will say it can't check it, because the app isn't registered with Apple yet. Choose **Done**.
 3. Open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. Enter your Mac password, then choose **Open**.
 
 You only do this once for each version. After an update, macOS may ask again for access to your calendar, mail or folders.
 
 ## Install on Windows
-1. [Download the installer](../../releases/latest/download/Neurothorn-Setup-1.3.0.exe) and open it.
+1. [Download the installer](../../releases/latest/download/Neurothorn-Setup-1.4.0.exe) and open it.
 2. Windows may say it protected your PC, because the app isn't signed by a registered publisher yet. Choose **More info**, then **Run anyway**.
 3. Neurothorn installs and adds a shortcut to your desktop. It doesn't need an administrator password.
 
@@ -79,7 +79,7 @@ To keep a folder out of the app, put an empty file called `.nosky` in it.
 ## Questions
 **Is it really free?** Yes, every feature, for as long as you like. Tips are welcome but never required.
 
-**I have version 1.2 and the trial ended.** Download 1.3 above. It opens without a licence, and your notes and settings stay as they were.
+**I have version 1.2 and the trial ended.** Download the newest version above. It opens without a licence, and your notes and settings stay as they were.
 
 **What can it read?** Only the folders you choose, plus your Claude Code chats if you say yes during setup. On a Mac, macOS asks before it can use Calendar or Mail. On Windows, it reads only the calendars you connect.
 
